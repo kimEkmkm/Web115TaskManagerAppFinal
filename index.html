@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TaskFlow Solutions - Task Manager</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Link to external CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1>TaskFlow Task Manager</h1>
+    <p>Organize, prioritize, and track your tasks efficiently.</p>
+  </header>
+
+  <main class="app-main">
+    <!-- Task Form -->
+    <section class="task-form-section">
+      <h2>Add a New Task</h2>
+      <form id="taskForm">
+        <div class="form-group">
+          <label for="taskName">Task Name:</label>
+          <input type="text" id="taskName" placeholder="Enter task name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="taskPriority">Priority:</label>
+          <select id="taskPriority">
+            <option value="High">High</option>
+            <option value="Medium" selected>Medium</option>
+            <option value="Low">Low</option>
+          </select>
+        </div>
+
+        <div class="form-group checkbox-group">
+          <label>
+            <input type="checkbox" id="taskImportant">
+            Mark as Important
+          </label>
+        </div>
+
+        <div class="form-group checkbox-group">
+          <label>
+            <input type="checkbox" id="taskCompleted">
+            Mark as Completed
+          </label>
+        </div>
+
+        <button type="submit" class="btn primary">Add Task</button>
+      </form>
+    </section>
+
+    <!-- Task List -->
+    <section class="task-list-section">
+      <h2>Your Tasks</h2>
+      <div id="taskmanager">
+        <!-- Tasks will be injected here using JavaScript .innerHTML -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <small>TaskFlow Solutions &copy; 2025</small>
+  </footer>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
